@@ -1,0 +1,72 @@
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.eggs/
+*.egg-info/
+dist/
+build/
+sdist/
+var/
+wheels/
+*.manifest
+*.spec
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Testing & Caching ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+
+# --- Project Specific Databases & Local Artifacts ---
+# Excludes your SQLite cache manager file so local caches don't get pushed
+.complexity_cache.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Local generated export reports or logs
+report.md
+report.json
+audit.json
+*.log
+
+# --- Environment & Configuration ---
+# Protects your API keys (Gemini, OpenAI, etc.)
+.env
+.env.local
+
+# --- IDEs & Operating Systems ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / JetBrains
+.idea/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
